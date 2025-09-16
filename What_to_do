@@ -1,0 +1,16 @@
+
+Start with doing the Model to understand how the data will be structured
+
+1 - Learn TensorFlow + Keras
+    - To see how to build and train a model
+
+
+
+2 - Creating the Database
+
+    knowing how the data will be used in the model 
+
+    - creating a scrapping program to get the data from the website
+    - cleaning the data
+    - storing the data in a csv file
+    (all this should be done automatically) using python Selenium and BeautifulSoup libraries
